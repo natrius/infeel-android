@@ -1,5 +1,6 @@
 package com.fronz.infeel
 
+import android.content.res.Configuration
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -24,6 +25,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
@@ -62,6 +64,7 @@ class MainActivity : ComponentActivity() {
             val themeMode by vm.themeMode.collectAsState()
             val languagePref by vm.language.collectAsState()
             val lang = resolveLanguage(languagePref)
+            val isLandscape = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
 
             ProvideLanguage(lang) {
                 InfeelAppTheme(themeMode) {
@@ -103,9 +106,10 @@ class MainActivity : ComponentActivity() {
                                 stringResource(R.string.app_name),
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .padding(top = 12.dp),
+                                    .padding(top = if (isLandscape) 2.dp else 12.dp),
                                 textAlign = TextAlign.Center,
-                                style = MaterialTheme.typography.displayMedium,
+                                style = if (isLandscape) MaterialTheme.typography.titleLarge
+                                else MaterialTheme.typography.displayMedium,
                                 fontFamily = FontFamily.Serif,
                                 color = Color(0xFFE2493B),
                             )

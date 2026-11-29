@@ -22,6 +22,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - **Layout on narrow screens / different display densities** (e.g. LineageOS with a different density or font scale than the stock ROM): the timeline filter chips in Stats and Settings now wrap into the next line (`FlowRow`) instead of squeezing the last chip letter-by-letter; the toggle rows in Settings no longer push the switch off-screen — the label wraps next to the switch instead.
+- **Wheel in landscape orientation**: the wheel is now sized by the smaller screen constraint (`aspectRatio(1f, matchHeightConstraintsFirst = true)`), so it fits the available height in landscape instead of overflowing and being clipped. The app header compacts in landscape to give the wheel more room.
+- **Duplicate feeling translations**: along several drill-down paths the German labels of level 2 and 3 were identical (e.g. Verängstigt–Besorgt–Besorgt, Überrascht–Erstaunt–Erstaunt, Glücklich–Dankbar–Dankbar), making the levels indistinguishable. Now distinct: Worried→Sorgenvoll, Astonished→Sprachlos, Revolted→Ekel, Thankful→Erkenntlich, Disheartened→Niedergeschlagen, Terrified→Panisch (was mistranslated as "terrorisiert"); the Zeiger wheel's level-3 "Unsure" is now "Uncertain" (Zweifelnd) so it no longer collides with level-2 "Insecure" (Unsicher). Same-path duplicates in Spanish and French were fixed as well (Thankful, Disheartened, Sickened, evening, French Apprehensive), and the missing translation for Willcox's "Daring" was added.
 
 ### Removed
 

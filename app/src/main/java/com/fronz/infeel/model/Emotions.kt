@@ -196,7 +196,7 @@ val zeiger2026Wheel = EmotionWheel(
         "Regretful" to listOf("Remorseful", "Sorry", "Rueful"),
         "Anxious" to listOf("Worried", "Nervous", "Apprehensive"),
         "Threatened" to listOf("Intimidated", "Alarmed", "Terrified"),
-        "Insecure" to listOf("Unsure", "Exposed", "Vulnerable"),
+        "Insecure" to listOf("Uncertain", "Exposed", "Vulnerable"),
         "Frustrated" to listOf("Impatient", "Exasperated", "Aggravated"),
         "Offended" to listOf("Insulted", "Indignant", "Outraged"),
         "Resentful" to listOf("Bitter", "Jealous", "Envious"),

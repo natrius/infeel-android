@@ -17,7 +17,6 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -213,8 +212,9 @@ private fun WheelLayout(
 ) {
     BoxWithConstraints(
         Modifier
-            .fillMaxWidth()
-            .aspectRatio(1f)
+            // Size the square by the smaller constraint so the wheel fits
+            // in landscape too (width-first would overflow the height there).
+            .aspectRatio(1f, matchHeightConstraintsFirst = true)
             .clipToBounds(),
     ) {
         val s = maxWidth
