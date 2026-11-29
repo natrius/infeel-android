@@ -1,0 +1,1 @@
+1.1.0: Der Rad-Screen zeigt jetzt auf Level 1 den Namen des aktiven Gefühlsrads an - man sieht immer, welches Rad in Benutzung ist. Build-Tooling aktualisiert (AGP 9.5.3).

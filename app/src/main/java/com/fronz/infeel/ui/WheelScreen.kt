@@ -156,14 +156,13 @@ fun WheelScreen(vm: AppViewModel) {
             )
             SnackbarHost(snackbarHostState, Modifier.align(Alignment.BottomCenter))
         }
-        if (level > 1) {
-            Text(
-                t("tap_center_save"),
-                color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.75f),
-                style = MaterialTheme.typography.bodySmall,
-                modifier = Modifier.padding(top = 4.dp, bottom = 16.dp),
-            )
-        }
+        // Level 1: subtly show the active wheel; level 2/3: the save hint.
+        Text(
+            if (level > 1) t("tap_center_save") else t("wheel_${wheel.id}"),
+            color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.75f),
+            style = MaterialTheme.typography.bodySmall,
+            modifier = Modifier.padding(top = 4.dp, bottom = 16.dp),
+        )
     }
 
     noteFor?.let { (id, emotion) ->

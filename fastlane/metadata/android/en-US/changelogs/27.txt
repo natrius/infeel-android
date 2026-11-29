@@ -1,0 +1,1 @@
+1.1.0: The wheel screen now shows the name of the active feeling wheel on level 1 - you always see which wheel is in use. Build tooling updated (AGP 9.5.3).
