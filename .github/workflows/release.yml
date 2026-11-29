@@ -5,28 +5,20 @@ on:
     tags:
       - 'v*'
 
+permissions:
+  contents: write
+
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Set up JDK 17
+      - name: Set up JDK
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
-
-      - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: '3.2'
-          bundler-cache: true
-
-      - name: Install Fastlane
-        run: bundle install
+          java-version: 21
 
       - name: Cache Gradle
         uses: actions/cache@v4
@@ -36,28 +28,59 @@ jobs:
             ~/.gradle/wrapper
           key: gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
 
-      - name: Build release APK (debug-signed)
-        run: bundle exec fastlane fdroid
+      # Sign only when the keystore secret is configured. Without it the
+      # release is still created (with the changelog as notes), just without
+      # an APK - build it locally with sign-release.ps1 and upload it, or
+      # set the secrets:
+      #   INFEEL_KEYSTORE_B64        base64 of the keystore file
+      #   INFEEL_KEYSTORE_PASSWORD   keystore password
+      #   INFEEL_KEY_PASSWORD         key password
+      - name: Prepare signing keystore
+        id: signing
         env:
-          INFEEL_KEYSTORE_PATH: ""
-          INFEEL_KEYSTORE_PASSWORD: ""
-          INFEEL_KEY_ALIAS: ""
-          INFEEL_KEY_PASSWORD: ""
+          KS_B64: ${{ secrets.INFEEL_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/infeel-upload.keystore"
+            echo "has_keystore=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_keystore=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::INFEEL_KEYSTORE_B64 secret not set - creating the release without APK."
+          fi
 
-      - name: Extract tag version
-        id: version
-        run: echo "VERSION=${GITHUB_REF#refs/tags/v}" >> $GITHUB_OUTPUT
+      - name: Build signed release APK
+        if: steps.signing.outputs.has_keystore == 'true'
+        env:
+          KS_PASS: ${{ secrets.INFEEL_KEYSTORE_PASSWORD }}
+          KEY_PASS: ${{ secrets.INFEEL_KEY_PASSWORD }}
+        run: |
+          ./gradlew assembleRelease \
+            "-Pandroid.injected.signing.store.type=PKCS12" \
+            "-Pandroid.injected.signing.store.file=$RUNNER_TEMP/infeel-upload.keystore" \
+            "-Pandroid.injected.signing.store.password=$KS_PASS" \
+            "-Pandroid.injected.signing.key.alias=infeel" \
+            "-Pandroid.injected.signing.key.password=$KEY_PASS"
+          cp app/build/outputs/apk/release/app-release.apk fastlane/infeel-release.apk
 
-      - name: Upload APK to GitHub Release
+      - name: Extract changelog for this version
+        run: |
+          VERSION="${GITHUB_REF#refs/tags/v}"
+          awk -v ver="$VERSION" '
+            $0 ~ "^## \\[" ver "\\]" { found = 1; next }
+            found && /^## \[/ { exit }
+            found { print }
+          ' CHANGELOG.md > release_notes.md
+          if [ ! -s release_notes.md ]; then
+            echo "No changelog section found for version $VERSION." > release_notes.md
+          fi
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: release_notes.md
+
+      - name: Upload APK to release
+        if: steps.signing.outputs.has_keystore == 'true'
         uses: softprops/action-gh-release@v2
         with:
           files: fastlane/infeel-release.apk
-          generate_release_notes: true
-
-      - name: Commit F-Droid metadata
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add fastlane/metadata/android/
-          git commit -m "chore: update F-Droid metadata for v${{ steps.version.outputs.VERSION }}" || true
-          git push
