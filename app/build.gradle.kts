@@ -12,8 +12,8 @@ android {
         applicationId = "com.fronz.infeel"
         minSdk = 26
         targetSdk = 36
-        versionCode = 26
-        versionName = "1.0.0"
+        versionCode = 27
+        versionName = "1.1.0"
 
         testInstrumentationRunner = "tools.fastlane.screengrab.junit3.ScreengrabJUnitRunner"
     }

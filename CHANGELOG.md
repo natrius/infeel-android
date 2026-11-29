@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] — versionCode 27
+
+### Added
+
+- **Active wheel on the Wheel screen (level 1)**: the wheel screen now subtly shows the name of the currently selected emotion wheel in the bottom slot (same place and style as the "tap the center to save" hint on levels 2/3), so it is always visible which wheel is in use.
+
+### Changed
+
+- **AGP updated**: 9.5.1 → 9.5.3 (build tooling maintenance).
+
 ## [1.0.0] — versionCode 26
 
 ### Added
