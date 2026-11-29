@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+
+# Android / IntelliJ
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Kotlin sessions
+.kotlin/
+
+# Fastlane build artifacts
+fastlane/infeel-release.apk
+fastlane/report.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Signing — never commit keystores or keys
+*.keystore
+*.jks
+!debug.keystore

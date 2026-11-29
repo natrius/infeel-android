@@ -1,0 +1,1 @@
+0.7.0: The emotion wheel is now selectable in Settings — included: "Infeel Wheel (Willcox + Unsure)", "Feeling Wheel" by Gloria Willcox (1982), "Feelings Wheel" by Kalen Zeiger (2026, psychology.com) and "Open Emotion Wheel" by David Thorpe (2025, openemotionwheel.com). A custom editable wheel can be added in Emotions.kt.

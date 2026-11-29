@@ -1,0 +1,1 @@
+0.4.4: Rebrand to Infeel. Settings buttons cleaned up; "Clear history" is now clearly marked as a destructive action. Emotion blobs on the wheel give clearer feedback when tapped.

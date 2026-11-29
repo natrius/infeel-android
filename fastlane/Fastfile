@@ -1,0 +1,92 @@
+# Fastfile for Infeel
+# https://docs.fastlane.tools/
+
+default_platform(:android)
+
+platform :android do
+  # ---------------------------------------------------------------
+  # Screenshots — captures screenshots via screengrab
+  # ---------------------------------------------------------------
+  desc "Capture screenshots for all locales"
+  lane :screenshots do
+    gradle(task: "assembleDebug")
+    gradle(task: "assembleDebugAndroidTest")
+    screengrab
+  end
+
+  # ---------------------------------------------------------------
+  # F-Droid — builds a release APK and updates F-Droid metadata
+  # ---------------------------------------------------------------
+  desc "Build release APK and update F-Droid metadata"
+  lane :fdroid do
+    gradle(
+      task: "assembleRelease",
+      properties: {
+        "android.injected.signing.store.type" => "PKCS12",
+        "android.injected.signing.store.file" => ENV["INFEEL_KEYSTORE_PATH"],
+        "android.injected.signing.store.password" => ENV["INFEEL_KEYSTORE_PASSWORD"],
+        "android.injected.signing.key.alias" => ENV["INFEEL_KEY_ALIAS"],
+        "android.injected.signing.key.password" => ENV["INFEEL_KEY_PASSWORD"],
+      }
+    )
+
+    # Copy the APK to a known location
+    apk_path = lane_context[SharedValues::GRADLE_APK_OUTPUT_PATH]
+    sh("cp #{apk_path} fastlane/infeel-release.apk")
+
+    UI.success("Release APK built: fastlane/infeel-release.apk")
+    UI.success("F-Droid metadata is in fastlane/metadata/android/")
+    UI.success("To submit to F-Droid, create a merge request at:")
+    UI.success("  https://gitlab.com/fdroid/fdroiddata")
+    UI.success("Include the fastlane/metadata/android/ directory in your repo.")
+  end
+
+  # ---------------------------------------------------------------
+  # Google Play — scaffolded for later (requires service account)
+  # ---------------------------------------------------------------
+  desc "Deploy to Google Play (not yet configured)"
+  lane :play_store do
+    UI.important("Google Play deployment not yet configured.")
+    UI.important("To enable:")
+    UI.important("1. Create a service account in Google Play Console")
+    UI.important("2. Download the JSON key file")
+    UI.important("3. Set json_key_path in supply action below")
+    UI.important("4. Uncomment the supply action")
+
+    # supply(
+    #   track: "internal",
+    #   json_key_path: "fastlane/service-account.json",
+    #   aab: "app/build/outputs/bundle/release/app-release.aab",
+    #   skip_upload_metadata: false,
+    #   skip_upload_images: false,
+    #   skip_upload_screenshots: false,
+    # )
+  end
+
+  # ---------------------------------------------------------------
+  # Bump version — increments versionCode and versionName
+  # ---------------------------------------------------------------
+  desc "Bump version code and name (pass version_name:)"
+  lane :bump_version do |options|
+    version_name = options[:version_name]
+
+    build_gradle = "app/build.gradle.kts"
+    content = File.read(build_gradle)
+
+    # Extract current versionCode
+    current_code = content.match(/versionCode = (\d+)/)[1].to_i
+    new_code = current_code + 1
+
+    if version_name.nil? || version_name.empty?
+      UI.user_error!("Please provide a version_name, e.g.: fastlane bump_version version_name:0.2.0")
+    end
+
+    # Update versionCode and versionName
+    content.gsub!(/versionCode = \d+/, "versionCode = #{new_code}")
+    content.gsub!(/versionName = "[^"]*"/, "versionName = \"#{version_name}\"")
+
+    File.write(build_gradle, content)
+
+    UI.success("Bumped versionCode to #{new_code} and versionName to #{version_name}")
+  end
+end

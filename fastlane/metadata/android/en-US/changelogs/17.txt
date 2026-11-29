@@ -1,0 +1,1 @@
+Hotfix 0.6.6: the "Out of control" blob (Bad > Stressed) now bulges slightly to the right.

@@ -1,0 +1,1 @@
+Hotfix 0.6.4: Ring-Abstand im Wheel wieder auf den ursprünglichen Wert zurückgesetzt; Blobs bleiben rundlicher, damit lange Texte weiterhin reinpassen.

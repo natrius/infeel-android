@@ -1,0 +1,15 @@
+<b>Infeel</b> is a simple, private feelings wheel for Android.
+
+Explore your emotions across three levels — from broad core feelings to specific nuances — and log them with a single tap. Your entries stay on your device.
+
+<b>Features</b>
+<ul>
+<li>Three-level emotion wheel (core → sub → specific)</li>
+<li>Log feelings with a tap, no forms to fill</li>
+<li>Review your history grouped by day</li>
+<li>See simple statistics over time</li>
+<li>Works fully offline — no account, no cloud</li>
+<li>Available in English and German</li>
+</ul>
+
+Based on Gloria Willcox's Feeling Wheel.

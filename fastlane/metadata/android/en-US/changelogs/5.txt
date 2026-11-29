@@ -1,0 +1,1 @@
+Hotfix 0.4.1: clearer backup button label ("Choose save location") and removed the redundant hint text.

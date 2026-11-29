@@ -1,0 +1,1 @@
+Hotfix 0.4.1: Klarerer Backup-Button („Speicherort auswählen") und redundanter Hinweistext entfernt.

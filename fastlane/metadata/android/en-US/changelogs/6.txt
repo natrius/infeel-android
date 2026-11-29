@@ -1,0 +1,1 @@
+Hotfix 0.4.2: slightly larger blobs on crowded rings (Angry, Happy) so they are easier to tap.

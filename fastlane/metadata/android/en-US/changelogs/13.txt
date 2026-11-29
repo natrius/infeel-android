@@ -1,0 +1,1 @@
+Hotfix 0.6.2: snackbars now always auto-dismiss after the short duration (4 s).

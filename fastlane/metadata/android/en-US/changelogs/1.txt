@@ -1,0 +1,1 @@
+Initial release of Infeel — a private feelings wheel for Android.

@@ -1,0 +1,1 @@
+Hotfix 0.6.1: Im Notiz-Dialog steht die Emotion in der Überschrift jetzt klein („Warum bist du glücklich?“).

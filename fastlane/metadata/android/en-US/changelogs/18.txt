@@ -1,0 +1,1 @@
+Hotfix 0.6.7: tapping a level-2 emotion that has no level-3 children (e.g. "Embarrassed" under "Unsure") now saves directly instead of switching to an empty level 3.

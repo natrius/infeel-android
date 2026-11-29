@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft blob fill -->
+    <path
+        android:fillColor="#E2493B"
+        android:fillAlpha="0.14"
+        android:pathData="M54,26
+            C64,24 74,30 76,40
+            C78,50 74,62 66,70
+            C58,76 46,76 38,70
+            C30,62 28,50 32,40
+            C36,32 44,28 54,26 Z" />
+
+    <!-- Blob outline -->
+    <path
+        android:strokeColor="#E2493B"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M54,26
+            C64,24 74,30 76,40
+            C78,50 74,62 66,70
+            C58,76 46,76 38,70
+            C30,62 28,50 32,40
+            C36,32 44,28 54,26 Z" />
+
+    <!-- Left eye -->
+    <path
+        android:fillColor="#E2493B"
+        android:pathData="M42,42 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+
+    <!-- Right eye -->
+    <path
+        android:fillColor="#E2493B"
+        android:pathData="M66,42 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="#E2493B"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M40,54 Q54,68 68,54" />
+
+</vector>

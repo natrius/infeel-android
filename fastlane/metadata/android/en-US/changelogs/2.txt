@@ -1,0 +1,1 @@
+New: notes/reasons for entries (add via snackbar action or tap an entry in history). Undo when deleting entries. Stats: daily trend chart and top sub-emotions.

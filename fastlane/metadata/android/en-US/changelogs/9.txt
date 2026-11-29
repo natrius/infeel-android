@@ -1,0 +1,1 @@
+0.5.0: New info hints on the feeling wheel — tap the (i) badge on any emotion for a short description. Can be turned off in Settings under "Emotion hints".

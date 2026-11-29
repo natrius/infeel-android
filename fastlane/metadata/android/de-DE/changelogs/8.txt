@@ -1,0 +1,1 @@
+0.4.4: Rebrand zu Infeel. Buttons in den Einstellungen aufgeräumt; „Verlauf löschen“ ist jetzt klar als destructive Aktion markiert. Emotions-Blobs auf dem Wheel geben beim Tippen deutlicheres Feedback.

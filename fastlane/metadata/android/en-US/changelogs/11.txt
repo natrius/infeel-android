@@ -1,0 +1,1 @@
+0.6.0: The note dialog now asks about the chosen feeling directly — "Why are you <emotion>?" when saving, "Why were you <emotion>?" when editing an entry in the history.

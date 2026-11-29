@@ -1,0 +1,1 @@
+Hotfix 0.6.5: core emotion blobs on the wheel are back to their original size (less overlap); only level 2/3 blobs keep the rounder, larger shape so long labels fit inside.

@@ -1,0 +1,1 @@
+Hotfix 0.6.2: Snackbars werden jetzt immer nach der kurzen Dauer (4 s) automatisch ausgeblendet.

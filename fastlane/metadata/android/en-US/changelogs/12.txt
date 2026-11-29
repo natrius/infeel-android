@@ -1,0 +1,1 @@
+Hotfix 0.6.1: in the note dialog heading the emotion is now lowercase ("Why are you happy?").

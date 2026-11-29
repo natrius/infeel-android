@@ -1,0 +1,1 @@
+Hotfix 0.4.3: settings reordered — theme and language first, then export & share, then backup.

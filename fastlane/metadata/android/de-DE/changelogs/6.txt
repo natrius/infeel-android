@@ -1,0 +1,1 @@
+Hotfix 0.4.2: etwas größere Blobs bei vollen Ringen (Wütend, Glücklich), damit sie leichter zu treffen sind.

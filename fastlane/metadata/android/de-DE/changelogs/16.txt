@@ -1,0 +1,1 @@
+Hotfix 0.6.5: Core-Emotions-Blobs im Wheel wieder in Originalgröße (weniger Überlappung); nur Level 2/3 behalten die rundere, größere Form, damit lange Texte reinpassen.

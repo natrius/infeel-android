@@ -1,0 +1,1 @@
+Hotfix 0.6.3: history rows show the emotion's face icon instead of a plain color dot; delete button uses a trash icon; the delete snackbar names the emotion ("Entry <emotion> deleted"). Wheel blobs sit further out from level 2 on and are rounder, so long labels like "Out of control" fit fully inside the blob.

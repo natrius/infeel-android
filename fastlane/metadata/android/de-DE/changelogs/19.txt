@@ -1,0 +1,1 @@
+0.7.0: Das Gefühlsrad ist jetzt in den Einstellungen wählbar — enthalten: „Infeel-Rad (Willcox + Unsicher)“, „Feeling Wheel“ von Gloria Willcox (1982), „Feelings Wheel“ von Kalen Zeiger (2026, psychology.com) und „Open Emotion Wheel“ von David Thorpe (2025, openemotionwheel.com). Ein eigenes editierbares Wheel kann in Emotions.kt ergänzt werden.

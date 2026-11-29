@@ -1,0 +1,1 @@
+Hotfix 0.5.1: the info (i) badges now sit on the emotion blobs instead of floating in the corner next to them.

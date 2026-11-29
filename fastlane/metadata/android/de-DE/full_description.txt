@@ -1,0 +1,15 @@
+<b>Infeel</b> ist ein einfaches, privates Gefühlsrad für Android.
+
+Erkunde deine Emotionen auf drei Ebenen — von grundlegenden Kerngefühlen bis zu spezifischen Nuancen — und erfasse sie mit einem einzigen Tippen. Deine Einträge bleiben auf deinem Gerät.
+
+<b>Funktionen</b>
+<ul>
+<li>Dreistufiges Emotionsrad (Kern → Unter → Spezifisch)</li>
+<li>Gefühle mit einem Tippen erfassen, keine Formulare</li>
+<li>Verlauf nach Tagen gruppiert ansehen</li>
+<li>Einfache Statistiken über die Zeit</li>
+<li>Funktioniert komplett offline — kein Konto, keine Cloud</li>
+<li>Verfügbar auf Englisch und Deutsch</li>
+</ul>
+
+Basierend auf dem Feeling Wheel von Gloria Willcox.

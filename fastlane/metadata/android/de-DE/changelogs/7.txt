@@ -1,0 +1,1 @@
+Hotfix 0.4.3: Einstellungen umsortiert — zuerst Design und Sprache, dann Export & Teilen, danach Backup.

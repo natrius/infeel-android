@@ -1,0 +1,20 @@
+# Screengrab configuration
+# https://docs.fastlane.tools/actions/screengrab/
+
+# List of locales to capture screenshots in
+locales([
+  "en-US",
+  "de-DE"
+])
+
+# Clear previously generated screenshots before taking new ones
+clear_previous_screenshots(true)
+
+# Output directory for screenshots (relative to fastlane/)
+output_directory("fastlane/metadata/android")
+
+# Theme to use (dark, light)
+# theme("dark")
+
+# Skip opening the summary after screengrab finishes
+skip_open_summary(true)

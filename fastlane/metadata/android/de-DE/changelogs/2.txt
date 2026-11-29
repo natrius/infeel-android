@@ -1,0 +1,1 @@
+Neu: Notizen/Gründe für Einträge (über Snackbar-Aktion oder Tippen auf einen Verlaufseintrag). Rückgängig beim Löschen. Statistik: täglicher Verlauf als Linie und häufigste Unter-Gefühle.

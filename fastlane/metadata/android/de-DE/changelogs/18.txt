@@ -1,0 +1,1 @@
+Hotfix 0.6.7: Tippt man auf eine Level-2-Emotion ohne Level-3-Kinder (z. B. „Verlegen“ unter „Unsicher“), wird direkt gespeichert statt auf ein leeres Level 3 zu wechseln.

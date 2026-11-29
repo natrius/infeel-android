@@ -1,0 +1,1 @@
+Hotfix 0.6.6: der „Außer Kontrolle“-Blob (Schlecht > Gestresst) ragt jetzt rechts etwas weiter raus.

@@ -1,0 +1,1 @@
+Version 0.4.0: Spanish and French translations added. Smaller blobs on crowded rings (Angry, Happy) to avoid overlap. Line break in the German label of "Let down".

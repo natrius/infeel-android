@@ -1,0 +1,1 @@
+Version 0.4.0: Spanische und französische Übersetzungen hinzugefügt. Kleinere Blobs bei vollen Ringen (Wütend, Glücklich) gegen Überlappung. Zeilenumbruch im deutschen Label von „Im Stich gelassen".

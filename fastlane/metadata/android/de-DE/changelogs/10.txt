@@ -1,0 +1,1 @@
+Hotfix 0.5.1: die Info-(i)-Abzeichen sitzen jetzt auf den Emotions-Blobs statt daneben in der Ecke zu schweben.

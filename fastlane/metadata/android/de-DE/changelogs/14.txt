@@ -1,0 +1,1 @@
+Hotfix 0.6.3: Verlaufseinträge zeigen statt eines Farbpunkts jetzt das Smiley der Emotion; Löschen-Button hat ein Mistkübel-Icon; die Lösch-Snackbar nennt die Emotion („Eintrag <Emotion> gelöscht“). Wheel-Blobs sitzen ab Level 2 weiter außen und sind rundlicher, damit lange Texte wie „Außer Kontrolle“ komplett in den Blob passen.

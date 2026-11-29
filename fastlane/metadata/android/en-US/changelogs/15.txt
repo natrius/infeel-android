@@ -1,0 +1,1 @@
+Hotfix 0.6.4: wheel ring distance back to the original spacing; blobs keep the rounder shape so long labels still fit inside.
