@@ -1,15 +1,21 @@
-<b>Infeel</b> is a simple, private feelings wheel for Android.
+<b>Infeel</b> is a private feelings wheel for Android — explore your emotional vocabulary and track how you feel over time.
 
-Explore your emotions across three levels — from broad core feelings to specific nuances — and log them with a single tap. Your entries stay on your device.
+Pick a core emotion and drill down through the wheel until one word clicks, then log it with a single tap. Everything stays on your device: no account, no cloud, no trackers.
 
 <b>Features</b>
 <ul>
-<li>Three-level emotion wheel (core → sub → specific)</li>
-<li>Log feelings with a tap, no forms to fill</li>
-<li>Review your history grouped by day</li>
-<li>See simple statistics over time</li>
-<li>Works fully offline — no account, no cloud</li>
-<li>Available in English and German</li>
+<li>Three-level feeling wheel — four wheels to choose from, including the classic Feeling Wheel by Gloria Willcox (1982) and newer wheels by Kalen Zeiger and David Thorpe</li>
+<li>Not sure what you feel? A dedicated "Unsure" segment lets you log it anyway</li>
+<li>Short descriptions on every emotion help you distinguish similar feelings</li>
+<li>Add a note about what prompted a feeling</li>
+<li>History grouped by day, with batched undo when deleting entries</li>
+<li>Statistics: timeline, weekday and time-of-day patterns, most frequent emotions</li>
+<li>Shareable summary image — e.g. to take along to a therapist visit</li>
+<li>Backup: automatic or manual, restore from JSON</li>
+<li>Export as CSV, JSON or plain text</li>
+<li>Material You dynamic colors, light and dark theme</li>
+<li>English, German, Spanish and French</li>
+<li>Works fully offline — no permissions, no trackers</li>
 </ul>
 
-Based on Gloria Willcox's Feeling Wheel.
+Based on published feeling wheels. This app is free software (GPL-3.0).

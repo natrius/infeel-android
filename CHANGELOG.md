@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] — versionCode 28
+
+### Added
+
+- **License**: the project is now licensed under the **GPL-3.0** (LICENSE file, verified byte-identical to the official text, + README section).
+
+### Changed
+
+- **Privacy: Android backup disabled** (`allowBackup="false"` + `dataExtractionRules`): the feelings database and preferences no longer participate in Android cloud backup or device-to-device transfer — consistent with the "all data stays on your device" promise.
+
+### Fixed
+
+- **Store descriptions** (en-US, de-DE): updated to the current feature set (four wheels, four languages, stats patterns, summary export, backup) — they still advertised "English and German" and only the Willcox wheel.
+- **About label**: the GitHub link in Settings → About no longer says "(placeholder)".
+- **CI (screenshots workflow)**: least-privilege permissions (`contents: read`), JDK 21 instead of 17, `bundler-cache: false` (no Gemfile.lock in the repo, Ruby is not installed locally).
+
 ## [1.1.0] — versionCode 27
 
 ### Added

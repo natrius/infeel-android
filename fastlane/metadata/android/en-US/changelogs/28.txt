@@ -1,0 +1,1 @@
+1.1.1: Privacy hardening - your feelings database no longer takes part in Android cloud backup or device transfer, consistent with "all data stays on your device". The project is now licensed under GPL-3.0. Updated store descriptions and the GitHub link in the About section.

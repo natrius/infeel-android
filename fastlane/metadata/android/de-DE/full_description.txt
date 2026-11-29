@@ -1,15 +1,21 @@
-<b>Infeel</b> ist ein einfaches, privates Gefühlsrad für Android.
+<b>Infeel</b> ist ein privates Gefühlsrad für Android — erweitere deinen emotionalen Wortschatz und verfolge über die Zeit, wie du dich fühlst.
 
-Erkunde deine Emotionen auf drei Ebenen — von grundlegenden Kerngefühlen bis zu spezifischen Nuancen — und erfasse sie mit einem einzigen Tippen. Deine Einträge bleiben auf deinem Gerät.
+Wähle eine Kern-Emotion und arbeite dich durch das Rad, bis ein Wort passt, und erfasse es mit einem einzigen Tippen. Alles bleibt auf deinem Gerät: kein Konto, keine Cloud, keine Tracker.
 
 <b>Funktionen</b>
 <ul>
-<li>Dreistufiges Emotionsrad (Kern → Unter → Spezifisch)</li>
-<li>Gefühle mit einem Tippen erfassen, keine Formulare</li>
-<li>Verlauf nach Tagen gruppiert ansehen</li>
-<li>Einfache Statistiken über die Zeit</li>
-<li>Funktioniert komplett offline — kein Konto, keine Cloud</li>
-<li>Verfügbar auf Englisch und Deutsch</li>
+<li>Dreistufiges Gefühlsrad — vier Räder zur Auswahl, darunter das klassische Feeling Wheel von Gloria Willcox (1982) und neuere Räder von Kalen Zeiger und David Thorpe</li>
+<li>Nicht sicher, was du fühlst? Ein eigenes „Unsicher“-Segment ermöglicht das Erfassen trotzdem</li>
+<li>Kurzbeschreibungen an jeder Emotion helfen, ähnliche Gefühle zu unterscheiden</li>
+<li>Notiz zum Auslöser eines Gefühls hinzufügen</li>
+<li>Verlauf nach Tagen gruppiert, mit Sammel-Rückgängig beim Löschen</li>
+<li>Statistiken: Zeitraum, Wochentag- und Tageszeit-Muster, häufigste Emotionen</li>
+<li>Teilbare Zusammenfassung als Bild — z. B. für einen Therapiebesuch</li>
+<li>Backup: automatisch oder manuell, Wiederherstellung aus JSON</li>
+<li>Export als CSV, JSON oder Klartext</li>
+<li>Material You Dynamische Farben, helles und dunkles Design</li>
+<li>Englisch, Deutsch, Spanisch und Französisch</li>
+<li>Funktioniert komplett offline — keine Berechtigungen, keine Tracker</li>
 </ul>
 
-Basierend auf dem Feeling Wheel von Gloria Willcox.
+Basierend auf veröffentlichten Gefühlsrädern. Diese App ist freie Software (GPL-3.0).

@@ -74,7 +74,7 @@ val strings: Map<String, LocStr> = mapOf(
     "never" to LocStr("never", "nie", "nunca", "jamais"),
     "auto_backup_saved" to LocStr("Automatic backup saved", "Automatisches Backup gespeichert", "Copia de seguridad automática guardada", "Sauvegarde automatique enregistrée"),
     "about" to LocStr("About", "Über", "Acerca de", "À propos"),
-    "about_github" to LocStr("GitHub repository (placeholder)", "GitHub-Repository (Platzhalter)", "Repositorio de GitHub (ejemplo)", "Dépôt GitHub (exemple)"),
+    "about_github" to LocStr("GitHub repository", "GitHub-Repository", "Repositorio de GitHub", "Dépôt GitHub"),
     "add_note" to LocStr("Add note", "Notiz hinzufügen", "Añadir nota", "Ajouter une note"),
     "note_label" to LocStr("Reason / note", "Grund / Notiz", "Motivo / nota", "Raison / note"),
     "note_hint" to LocStr("e.g. what triggered this feeling…", "z.B. was dieses Gefühl ausgelöst hat…", "p. ej., qué desencadenó este sentimiento…", "p. ex. ce qui a provoqué ce sentiment…"),

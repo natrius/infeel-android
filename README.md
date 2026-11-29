@@ -78,3 +78,7 @@ needs a keystore — see the script header for one-time setup).
 - The blob shapes are generated deterministically (`seedFor(name)`), so every feeling word keeps a stable, organic shape across sessions.
 - All data stays on the device (Room DB `feels.db`); no network permission is requested.
 - Originally created by Dr. Gloria Willcox - the Feelings Wheel, Transactional Analysis Journal 12:4 (1982).
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE). You may use, study, share and improve it; derivatives must be published under the same license. The feeling vocabulary follows published wheels by their respective authors (see above).

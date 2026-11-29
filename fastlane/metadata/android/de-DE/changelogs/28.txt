@@ -1,0 +1,1 @@
+1.1.1: Privacy-Härtung — deine Gefühls-Datenbank nimmt nicht mehr an Android-Cloud-Backup oder Geräteübertragung teil, konsistent mit „alle Daten bleiben auf deinem Gerät". Das Projekt steht jetzt unter GPL-3.0. Store-Beschreibungen und der GitHub-Link im Über-Abschnitt aktualisiert.
